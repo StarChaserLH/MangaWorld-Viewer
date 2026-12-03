@@ -1,0 +1,315 @@
+{
+  "schema": 2,
+  "viewer_version": "1.1.0",
+  "source": {
+    "commit": "4f30abcf408ffa86e01b4aa941f9e7c3d6ed5fe3",
+    "base_commit": "4f30abcf408ffa86e01b4aa941f9e7c3d6ed5fe3",
+    "tree": "committed"
+  },
+  "asset_revision": "6g2lite",
+  "base": "/MangaWorld-Viewer/",
+  "wasm": "Rapier and Meshopt WASM are embedded in their JavaScript modules.",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 601,
+      "sha256": "99478aae87c06d3f67e69fcd77547ef4fe96adcadf41c923c3dce40d9b637b7b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 835,
+      "sha256": "9636fa8033fbe9f0f660b862260539bb69c5cd2126ee518adda0dabdc2021b42"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 113444,
+      "sha256": "8fc5a4a6d938fba6bc09de7afe94c4d86d220fbc839f54a328b03786aaadc617"
+    },
+    {
+      "path": "actions.json",
+      "bytes": 27494,
+      "sha256": "fd6c8f242755f964faf400b6edf44d97e0ae259a26534a290e232af2b19b4f43"
+    },
+    {
+      "path": "assets/explore-CZdIR9RY.js",
+      "bytes": 4352004,
+      "sha256": "2917f08e6ef0801a0e823d47062c6faf83a401409874bd8e0e752494721c5ad6"
+    },
+    {
+      "path": "assets/index-CePpk2B7.css",
+      "bytes": 8179,
+      "sha256": "c5251edb08a39ee0b7e2758a3dd682aa02f7e2e0e7fdd55a6af3e8646dd8ba29"
+    },
+    {
+      "path": "assets/index-DpzklI9a.js",
+      "bytes": 838645,
+      "sha256": "36209ec46e7cbd64cba2cef2cbd0bea844408804deb9194a22f997ec3bd28c1c"
+    },
+    {
+      "path": "assets/mark-BvlRzIhN.svg",
+      "bytes": 212,
+      "sha256": "6417302bbab37d15e287f35da13f33de532602b581c9634aed80b56c2c2e9308"
+    },
+    {
+      "path": "contact-footprints.json",
+      "bytes": 5472,
+      "sha256": "785e1e8de3335472164ff76c718d503d9b51d572d7d79eef186b04b566307c8e"
+    },
+    {
+      "path": "explore-collision.json",
+      "bytes": 108246,
+      "sha256": "835570e007d419a2d83a7137c23770ed655007e572d7245d1855f7db1a48582d"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7084,
+      "sha256": "2bd2dc30fdb2c458947fb8ed40ce66d6760bdf7613845716d7a3cff3d8262428"
+    },
+    {
+      "path": "optimized-meshopt.glb",
+      "bytes": 9363724,
+      "sha256": "52e192b5dbe594c877d58bea40046963f6a4c03e5d8b79493a843322334dd8f7"
+    },
+    {
+      "path": "runtime-manifest.json",
+      "bytes": 588791,
+      "sha256": "136e60378a38944f06730e2365b84d2dff671c66ecc28d902fbb3bb1c3a5285d"
+    },
+    {
+      "path": "texture-manifest.json",
+      "bytes": 7632,
+      "sha256": "96ea516a99a3ec0623dd5acc33665cf5902b1a7389907141ab2df86a2618ce43"
+    },
+    {
+      "path": "textures/curtain_base.png",
+      "bytes": 48212,
+      "sha256": "9647daa50a88a77d41947bff6db0854cb6622c2d97360bfe713af7557e7c6bf1"
+    },
+    {
+      "path": "textures/curtain_normal.png",
+      "bytes": 91169,
+      "sha256": "aa5279e8af3c50136f368e53e34cd1263bd357a513de638d81f830436b059d92"
+    },
+    {
+      "path": "textures/curtain_rough.png",
+      "bytes": 34730,
+      "sha256": "a98a7889edd52ea6ac1616b6a3c20f5ae8cbf415b01123352757016fcc066eb7"
+    },
+    {
+      "path": "textures/deskmat_base.png",
+      "bytes": 34764,
+      "sha256": "d1130e12ac3796c8a93c3e664cbce71cae06c287a8c1dd6c01c6c59bbc962a52"
+    },
+    {
+      "path": "textures/deskmat_normal.png",
+      "bytes": 53285,
+      "sha256": "844a892da8ff31724c963b387a2c827ab863733391a78dba1df0bfc2b5e9091e"
+    },
+    {
+      "path": "textures/deskmat_rough.png",
+      "bytes": 34770,
+      "sha256": "4a419e0f8bcb2727a01878332af6617fa03f388ee5052c9ef44b6f1ace3e7131"
+    },
+    {
+      "path": "textures/fabric_base.png",
+      "bytes": 43444,
+      "sha256": "78ebc8666d437d4ad3d15f76be492f8cf8732f99dd7ad11bacd26074ee620201"
+    },
+    {
+      "path": "textures/fabric_normal.png",
+      "bytes": 88208,
+      "sha256": "031eaf9c273bd8c6a35fe8cae9f036742ac7f43d7ac978446215e7d7878987f5"
+    },
+    {
+      "path": "textures/fabric_rough.png",
+      "bytes": 34731,
+      "sha256": "220b9153607e9d83d8a2b202c22abd4dd6b9f7c52bd18dbba52101e782d7421e"
+    },
+    {
+      "path": "textures/furniture_wood_base.png",
+      "bytes": 35658,
+      "sha256": "748ee07180de162f439a99c1562e84dd05862396c44cbf03d2d30d1dcf1b1c62"
+    },
+    {
+      "path": "textures/furniture_wood_normal.png",
+      "bytes": 41813,
+      "sha256": "66ac88dc31feed9d16d652a7032a21d2ae96adb8be33311db6a96a98159613c6"
+    },
+    {
+      "path": "textures/furniture_wood_rough.png",
+      "bytes": 24970,
+      "sha256": "53239dc7865c4995adf351ff734c82620cc2268d005fdecab558efc06d868f6b"
+    },
+    {
+      "path": "textures/ground_aggregate_base.png",
+      "bytes": 43167,
+      "sha256": "ce6d3d36190ab8f8f6938dfa07c07b3538d3f1bbc6504e6121e3075f8826d558"
+    },
+    {
+      "path": "textures/ground_aggregate_normal.png",
+      "bytes": 62219,
+      "sha256": "8a420f6151850db3801bd3dff9a767938f87791f0e06e28d73d2c31a7a2f005c"
+    },
+    {
+      "path": "textures/ground_aggregate_rough.png",
+      "bytes": 32241,
+      "sha256": "8c62ebcb412ce528ecd3f9e576fb4fd5fc8840e997d255daf27df4ac9819a925"
+    },
+    {
+      "path": "textures/masonry_road_base.png",
+      "bytes": 48396,
+      "sha256": "3ed155bbe2830acdb35a5f798f1a7582da8bd831fb228aa3e58dd933558bb0f6"
+    },
+    {
+      "path": "textures/masonry_road_normal.png",
+      "bytes": 82564,
+      "sha256": "c901efe1175d14b69c5ff5155a087a190e0a2bc921ef69ccc933633d7b2ba75d"
+    },
+    {
+      "path": "textures/masonry_road_rough.png",
+      "bytes": 32125,
+      "sha256": "e518eb5b44300f97d63c4251aed979dd9fd448136d40643e2981c92ae1cf9821"
+    },
+    {
+      "path": "textures/mortar_base.png",
+      "bytes": 29897,
+      "sha256": "89fe87004e44dde03e93a9d469a68bbcb8130d046952bdc0cbaa9d1b8a36410e"
+    },
+    {
+      "path": "textures/mortar_normal.png",
+      "bytes": 45838,
+      "sha256": "df3baae43e76eca308a606ec514ac71255ae37727bdaf9a54e2d6ac490287035"
+    },
+    {
+      "path": "textures/mortar_rough.png",
+      "bytes": 31022,
+      "sha256": "a21e83571c9d825d5069b2154379e0988f66f66a3c604401b016b3d19c3b5682"
+    },
+    {
+      "path": "textures/roof_base.png",
+      "bytes": 33012,
+      "sha256": "7994b4fc97eeff100d0f0811ed07769f7ce4e4ef2079c427e6fba2578544e09e"
+    },
+    {
+      "path": "textures/roof_joint_base.png",
+      "bytes": 27598,
+      "sha256": "57abd7cff79a3b35cc18cc162db29f40a49c4cdaa4d5b666dced294ef129b59b"
+    },
+    {
+      "path": "textures/roof_joint_normal.png",
+      "bytes": 22604,
+      "sha256": "2e6be6acfaf6602a38601f1c28a8f7212c2d4b549993be782b37f1fd0826a8a5"
+    },
+    {
+      "path": "textures/roof_joint_rough.png",
+      "bytes": 26683,
+      "sha256": "18e076033ab262e4398584d699cda22cb2b1c7bafd3f00364ca8545b0cf72ab1"
+    },
+    {
+      "path": "textures/roof_normal.png",
+      "bytes": 21055,
+      "sha256": "aaaee30594db5a6b6a9159fdeb99f7b3f191dee884cd5568a68ebf09a9c4ff20"
+    },
+    {
+      "path": "textures/roof_rough.png",
+      "bytes": 26466,
+      "sha256": "0c6d137fbe8b497e85a886f239f4ae9f7f34396504397464134c95fe15cda029"
+    },
+    {
+      "path": "textures/structure_wood_base.png",
+      "bytes": 30016,
+      "sha256": "72512b6942acee490891ebfd3baa8703826efc2f83a8504d01f89e57a27cc6f8"
+    },
+    {
+      "path": "textures/structure_wood_normal.png",
+      "bytes": 41575,
+      "sha256": "b7ab4e16e91ab8dc51e594ee24b3f8ec2667c1207705dec6c6910772c0157678"
+    },
+    {
+      "path": "textures/structure_wood_rough.png",
+      "bytes": 25017,
+      "sha256": "da2e121ef33d4f09afca6bc6889e62e9687a0b84b09aa3ae137b6afdd59109db"
+    },
+    {
+      "path": "textures/tatami_base.png",
+      "bytes": 45443,
+      "sha256": "b66be008cedeaf0b1e20c34420997c56222a40ca20b7153d4d5096fef2fb54fb"
+    },
+    {
+      "path": "textures/tatami_edge_base.png",
+      "bytes": 33284,
+      "sha256": "0647707f0c8a96a3b954660bd6df8203e5c9491473aac2a162e72dbb8eb8e9b1"
+    },
+    {
+      "path": "textures/tatami_edge_normal.png",
+      "bytes": 91880,
+      "sha256": "67c3a5c944257f89ea45048e03f5bc7166ffd5fa1d80d3e2eee8a9f394a5bfec"
+    },
+    {
+      "path": "textures/tatami_edge_rough.png",
+      "bytes": 34794,
+      "sha256": "caa7aa85fd7a8d59eaca9a5de908232368b07973b4fc6571099a5677d9c0a23a"
+    },
+    {
+      "path": "textures/tatami_normal.png",
+      "bytes": 116257,
+      "sha256": "1b3acb1e6871ae74e59a972e26dc10de1e6419a0942c8e50d5933978b32b0722"
+    },
+    {
+      "path": "textures/tatami_rough.png",
+      "bytes": 38154,
+      "sha256": "4b340789a29fd3087616ac82359d25de1dfb267ce7044c6001631e23415585ba"
+    },
+    {
+      "path": "textures/walls_base.png",
+      "bytes": 31392,
+      "sha256": "f87459277407439b4bb4acf3dc74d52acd7bb2f733e32a179ee1e83360326893"
+    },
+    {
+      "path": "textures/walls_normal.png",
+      "bytes": 54172,
+      "sha256": "83aae70cd5620348cc0446c3b244f04819e45775ae0d3fbed902ff18987f2091"
+    },
+    {
+      "path": "textures/walls_rough.png",
+      "bytes": 32132,
+      "sha256": "bd4273591decf5d16a402c8e2b49304af1e04d2d30faf6675f78d3dede35833e"
+    },
+    {
+      "path": "views/desk.webp",
+      "bytes": 6702,
+      "sha256": "18a02c329a39cc70d8a7e7836abc4ccb60814171e7dd2c7136e16514552e8086"
+    },
+    {
+      "path": "views/garden.webp",
+      "bytes": 8560,
+      "sha256": "fc3db590f3e18a10ab56dffea9ff6dca296225e7b59e40a78e0921f942c970ce"
+    },
+    {
+      "path": "views/house.webp",
+      "bytes": 7818,
+      "sha256": "ee5197f6db7c43d4e53fbb08d08bbbae4b6301b89f4d445fa668e2c98536b238"
+    },
+    {
+      "path": "views/living.webp",
+      "bytes": 9100,
+      "sha256": "a22ffb645b7d70b4eed0b958f8db260ec48643ad5dae543b2243faedf0e4b65f"
+    },
+    {
+      "path": "views/nobita.webp",
+      "bytes": 11056,
+      "sha256": "1f6b027ccccf70c0a0efce1d377df008bbf2f2fdd2a6462794839f0e563ef7aa"
+    },
+    {
+      "path": "views/street.webp",
+      "bytes": 6292,
+      "sha256": "6585b38122bfd6f4f41b2cee74ab815c9ddd58c8bc82f848d986fdf5927d2e8b"
+    }
+  ],
+  "total_bytes": 17176648
+}

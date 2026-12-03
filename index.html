@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="在三种视觉风格中参观野比家的住宅、庭院与大雄房间。">
+  <meta name="theme-color" content="#f3f2e9">
+  <link rel="icon" type="image/svg+xml" href="/MangaWorld-Viewer/assets/mark-BvlRzIhN.svg">
+  <title>MangaWorld · 001 大雄的家</title>
+  <script type="module" crossorigin src="/MangaWorld-Viewer/assets/index-DpzklI9a.js"></script>
+  <link rel="stylesheet" crossorigin href="/MangaWorld-Viewer/assets/index-CePpk2B7.css">
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="brand" viewBox="0 0 24 24"><path d="M3.5 5.5h17v13h-17zM11.5 5.5v13m0-7h9"/></symbol>
+    <symbol id="orbitIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-35 12 12)"/></symbol>
+    <symbol id="walkIcon" viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="1.7"/><path d="m7 12 3-3 3-.7 2.2 4H19m-7-3-1 6 4 2v4m-4-6-3.5 6"/></symbol>
+    <symbol id="buildingIcon" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="settingsIcon" viewBox="0 0 24 24"><path d="M4 7h6m4 0h6M4 17h10m4 0h2"/><path d="M10 4v6m4 4v6"/></symbol>
+    <symbol id="fullIcon" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="helpIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-1 .7-1.5 1-1.5 2.4m0 3.1v.1"/></symbol>
+  </svg>
+  <main class="museum" id="museum">
+    <header class="masthead">
+      <div class="identity">
+        <svg class="mark" aria-hidden="true"><use href="#brand"/></svg>
+        <div><span class="wordmark">MangaWorld</span><span class="subtitle">漫画世界漫游馆</span></div>
+      </div>
+      <nav class="modes" aria-label="操作模式">
+        <button id="orbit" aria-pressed="true" disabled><svg aria-hidden="true"><use href="#orbitIcon"/></svg>观景</button>
+        <button id="walk" aria-pressed="false" disabled><svg aria-hidden="true"><use href="#walkIcon"/></svg>漫游</button>
+      </nav>
+      <button class="icon-button" id="help" title="操作说明" aria-label="操作说明"><svg aria-hidden="true"><use href="#helpIcon"/></svg><span>操作说明</span></button>
+    </header>
+
+    <section class="viewport" aria-label="大雄的家三维视口" aria-busy="true">
+      <canvas id="scene" aria-label="大雄的家三维场景"></canvas>
+      <div class="fade" aria-hidden="true"></div>
+      <div class="scene-title"><h1><span>001</span> · 大雄的家</h1></div>
+      <aside class="panel-stack">
+        <div class="tools" role="group" aria-label="视口工具">
+          <button class="icon-button" id="building" aria-controls="buildingPanel" aria-expanded="false" data-tooltip="楼层展示" aria-label="建筑展示" disabled><svg aria-hidden="true"><use href="#buildingIcon"/></svg></button>
+          <button class="icon-button" id="settings" aria-controls="settingsPanel" aria-expanded="false" data-tooltip="时段与画质" aria-label="设置"><svg aria-hidden="true"><use href="#settingsIcon"/></svg></button>
+          <button class="icon-button" id="fullscreen" data-tooltip="全屏" aria-label="切换全屏"><svg aria-hidden="true"><use href="#fullIcon"/></svg></button>
+        </div>
+        <section id="buildingPanel" class="panel" aria-label="建筑展示" hidden>
+          <h2>建筑展示</h2>
+          <div class="building-options" id="exhibits">
+            <button data-exhibit="full" aria-pressed="true">完整住宅</button>
+            <button data-exhibit="lower" aria-pressed="false">一楼开放</button>
+            <button data-exhibit="upper" aria-pressed="false">二楼开放</button>
+            <button data-exhibit="exploded" aria-pressed="false">楼层拆解</button>
+          </div>
+          <button id="restoreBuilding" class="quiet">复原建筑</button>
+        </section>
+        <section id="settingsPanel" class="panel" aria-label="设置" hidden>
+          <h2>设置</h2>
+          <label>时段<select id="time"><option value="clear">晴昼</option><option value="afternoon">午后</option><option value="blue_hour">蓝调时刻</option></select></label>
+          <label>画质<select id="quality"><option value="balanced">均衡</option><option value="high">高画质</option></select></label>
+          <button id="resetCamera" class="quiet" disabled>复位相机</button>
+          <button id="resetScene" class="quiet" disabled>复位场景</button>
+        </section>
+      </aside>
+      <div id="loading" class="loading">
+        <div class="loading-card">
+          <span class="loading-title">大雄的家</span>
+          <p id="loadingText" role="status">正在读取场景…</p>
+          <progress id="modelProgress" max="100" aria-label="模型下载进度"></progress>
+          <button class="quiet" id="retryLoad" hidden>重新加载</button>
+        </div>
+      </div>
+      <div id="reticle" class="reticle" aria-hidden="true" hidden></div>
+      <div class="walk-hud" id="walkHud" hidden>
+        <p id="walkStatus" role="status"></p>
+        <button id="lockMouse">锁定鼠标</button><button id="spawn">返回出生点</button>
+      </div>
+      <div class="object-hud" id="objectHud" hidden><span id="objectName"></span><button id="toggleObject">打开</button></div>
+      <div class="scene-controls">
+        <span id="tip">拖动旋转 · 滚轮缩放 · 右键平移</span>
+        <div id="styles" class="styles" role="group" aria-label="视觉风格">
+          <button data-look="cinematic" aria-pressed="true" disabled>电影</button>
+          <button data-look="anime" aria-pressed="false" disabled>动画</button>
+          <button data-look="diorama" aria-pressed="false" disabled>沙盘</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="camera-dock">
+      <h2>固定机位</h2>
+      <nav id="cameras" class="cameras" aria-label="固定机位"></nav>
+      <span id="cameraHint" hidden>返回观景后可选择固定机位</span>
+    </footer>
+  </main>
+  <dialog id="guide" aria-labelledby="guideTitle">
+    <form method="dialog">
+      <div class="dialog-title"><h2 id="guideTitle">操作说明</h2><button class="quiet" autofocus>关闭</button></div>
+      <h3>观景</h3>
+      <p id="orbitGuide">拖动旋转、滚轮缩放、右键拖动平移。点选可操作的门窗或家具，再点击打开或关闭。</p>
+      <div id="walkGuide"><h3>漫游</h3><p>锁定鼠标后用 <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走，移动鼠标观察。对准物体按 <kbd>E</kbd> 操作，按 <kbd>Esc</kbd> 释放鼠标，按 <kbd>R</kbd> 返回出生点。按 <kbd>1</kbd> 切换动画，按 <kbd>2</kbd> 切换电影。</p></div>
+      <p>「复位相机」只调整视角。「复位场景」恢复建筑、动件和环境。</p>
+    </form>
+  </dialog>
+</body>
+</html>

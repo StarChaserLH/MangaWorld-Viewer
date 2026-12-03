@@ -1,0 +1,281 @@
+{
+  "technique": "runtime projected soft foot shadows",
+  "sources": [
+    {
+      "asset_id": "Bookcase.Side.A",
+      "floor": "02",
+      "center": [
+        5.94,
+        2.773,
+        -4.9765
+      ],
+      "width": 0.55,
+      "depth": 0.247,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Bookcase.Side.B",
+      "floor": "02",
+      "center": [
+        5.94,
+        2.773,
+        -3.4135
+      ],
+      "width": 0.55,
+      "depth": 0.247,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Chair.RadialFoot.1",
+      "floor": "02",
+      "center": [
+        4.664289,
+        2.8,
+        -3.0392895
+      ],
+      "width": 0.5144,
+      "depth": 0.5144,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Chair.RadialFoot.2",
+      "floor": "02",
+      "center": [
+        4.80571,
+        2.8,
+        -3.0392895
+      ],
+      "width": 0.5144,
+      "depth": 0.5144,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Chair.RadialFoot.3",
+      "floor": "02",
+      "center": [
+        4.80571,
+        2.8,
+        -3.180711
+      ],
+      "width": 0.5144,
+      "depth": 0.5144,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Chair.RadialFoot.4",
+      "floor": "02",
+      "center": [
+        4.664289,
+        2.8,
+        -3.180711
+      ],
+      "width": 0.5144,
+      "depth": 0.5144,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Desk.Pedestal.Back",
+      "floor": "02",
+      "center": [
+        4.349999,
+        2.775,
+        -2.1955
+      ],
+      "width": 0.498,
+      "depth": 0.281,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Desk.Pedestal.Base",
+      "floor": "02",
+      "center": [
+        4.349999,
+        2.773,
+        -2.473
+      ],
+      "width": 0.458,
+      "depth": 0.754,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Desk.Pedestal.Left",
+      "floor": "02",
+      "center": [
+        4.4795,
+        2.773,
+        -2.4625
+      ],
+      "width": 0.241,
+      "depth": 0.775,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Desk.Pedestal.Right",
+      "floor": "02",
+      "center": [
+        4.2204995,
+        2.773,
+        -2.4625
+      ],
+      "width": 0.241,
+      "depth": 0.775,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "SmallCase.Side.A",
+      "floor": "02",
+      "center": [
+        5.9374995,
+        2.773,
+        -2.8555
+      ],
+      "width": 0.525,
+      "depth": 0.239,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "SmallCase.Side.B",
+      "floor": "02",
+      "center": [
+        5.9374995,
+        2.773,
+        -2.5195
+      ],
+      "width": 0.525,
+      "depth": 0.239,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.genkan.ShoeCabinet.Panel.0",
+      "floor": "01",
+      "center": [
+        5.772,
+        0.044,
+        -0.53
+      ],
+      "width": 0.309,
+      "depth": 0.458,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.genkan.ShoeCabinet.Panel.1",
+      "floor": "01",
+      "center": [
+        5.772,
+        0.044,
+        -0.81
+      ],
+      "width": 0.309,
+      "depth": 0.458,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.genkan.ShoeCabinet.Panel.2",
+      "floor": "01",
+      "center": [
+        5.772,
+        0.044,
+        -0.994
+      ],
+      "width": 0.309,
+      "depth": 0.458,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.guest_parents.Storage.Case",
+      "floor": "01",
+      "center": [
+        0.38,
+        0.024,
+        -7.09
+      ],
+      "width": 0.748,
+      "depth": 1.248,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.guest_parents.Storage.Panel.0",
+      "floor": "01",
+      "center": [
+        0.632,
+        0.095,
+        -7.09
+      ],
+      "width": 0.383,
+      "depth": 1.302,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.living.Cushion.1",
+      "floor": "01",
+      "center": [
+        1.434972,
+        0.023,
+        -3.547759
+      ],
+      "width": 0.6524,
+      "depth": 0.6365,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.living.Cushion.2",
+      "floor": "01",
+      "center": [
+        1.349811,
+        0.023,
+        -4.6300905
+      ],
+      "width": 0.6775,
+      "depth": 0.6634,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.living.Cushion.3",
+      "floor": "01",
+      "center": [
+        2.2477905,
+        0.023,
+        -4.1862825
+      ],
+      "width": 0.6728,
+      "depth": 0.6583,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.living.Cushion.4",
+      "floor": "01",
+      "center": [
+        0.580015,
+        0.023,
+        -4.019065
+      ],
+      "width": 0.6577,
+      "depth": 0.6421,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.living.Television.Cabinet",
+      "floor": "01",
+      "center": [
+        0.67,
+        0.024,
+        -5.0
+      ],
+      "width": 1.118,
+      "depth": 0.668,
+      "strength": 0.93
+    },
+    {
+      "asset_id": "Interior.parlor.Sofa.Platform",
+      "floor": "01",
+      "center": [
+        1.811857,
+        0.088625,
+        -2.506042
+      ],
+      "width": 2.0452,
+      "depth": 1.06,
+      "strength": 0.93
+    }
+  ]
+}
