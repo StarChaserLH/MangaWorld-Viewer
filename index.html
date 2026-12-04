@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#f3f2e9">
   <link rel="icon" type="image/svg+xml" href="/MangaWorld-Viewer/assets/mark-BvlRzIhN.svg">
   <title>MangaWorld · 001 大雄的家</title>
-  <script type="module" crossorigin src="/MangaWorld-Viewer/assets/index-BIwkp51N.js"></script>
-  <link rel="stylesheet" crossorigin href="/MangaWorld-Viewer/assets/index-BP-Tp61X.css">
+  <script type="module" crossorigin src="/MangaWorld-Viewer/assets/index-C6r1d8Yx.js"></script>
+  <link rel="stylesheet" crossorigin href="/MangaWorld-Viewer/assets/index-3vCa4H46.css">
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -81,12 +81,26 @@
         <progress id="exploreProgress" aria-label="漫游加载进度"></progress>
         <div><button class="quiet" id="retryExplore" hidden>重试</button><button class="quiet" id="cancelExplore">取消</button></div>
       </div>
+      <div id="timeLoading" class="scene-loading loading-card" hidden>
+        <p>正在准备时光机……</p>
+        <p id="timeLoadingText" role="status"></p>
+        <progress id="timeProgress" max="100" aria-label="时空资源加载进度"></progress>
+        <div><button class="quiet" id="retryTime" hidden>重试</button><button class="quiet" id="cancelTime">取消</button></div>
+      </div>
+      <div class="time-title" hidden><h1>时光机 · 超空间</h1></div>
+      <div id="timeControls" class="time-controls" hidden>
+        <div class="styles" aria-label="超空间机位">
+          <button data-time-view="vehicle" aria-pressed="true">时光机</button>
+          <button data-time-view="wide" aria-pressed="false">环流全景</button>
+        </div>
+        <button id="returnHome" class="quiet">返回大雄房间</button>
+      </div>
       <div id="reticle" class="reticle" aria-hidden="true" hidden></div>
       <div class="walk-hud" id="walkHud" hidden>
-        <p id="walkStatus" role="status"></p>
-        <button id="lockMouse">锁定鼠标</button><button id="spawn">返回出生点</button>
+        <p id="walkStatus" role="status"></p><span id="walkTimePrompt" hidden>F · 进入时光机</span>
+        <button id="lockMouse">锁定鼠标</button><button id="spawn">返回出生点</button><button id="walkTime" hidden>进入时光机</button>
       </div>
-      <div class="object-hud" id="objectHud" hidden><span id="objectName"></span><button id="toggleObject">打开</button></div>
+      <div class="object-hud" id="objectHud" hidden><span id="objectName"></span><button id="toggleObject">打开</button><button id="objectTime" hidden>进入时光机</button></div>
       <div class="scene-controls">
         <span id="tip">拖动旋转 · 滚轮缩放 · 右键平移</span>
         <div id="styles" class="styles" role="group" aria-label="视觉风格">
