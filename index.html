@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#f3f2e9">
   <link rel="icon" type="image/svg+xml" href="/MangaWorld-Viewer/assets/mark-BvlRzIhN.svg">
   <title>MangaWorld · 001 大雄的家</title>
-  <script type="module" crossorigin src="/MangaWorld-Viewer/assets/index-DpzklI9a.js"></script>
-  <link rel="stylesheet" crossorigin href="/MangaWorld-Viewer/assets/index-CePpk2B7.css">
+  <script type="module" crossorigin src="/MangaWorld-Viewer/assets/index-BIwkp51N.js"></script>
+  <link rel="stylesheet" crossorigin href="/MangaWorld-Viewer/assets/index-BP-Tp61X.css">
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -36,6 +36,12 @@
     <section class="viewport" aria-label="大雄的家三维视口" aria-busy="true">
       <canvas id="scene" aria-label="大雄的家三维场景"></canvas>
       <div class="fade" aria-hidden="true"></div>
+      <img id="fallbackPreview" alt="三维模型渲染预览，当前为静态图片" hidden>
+      <details id="diagnosis" hidden>
+        <summary>加载诊断</summary>
+        <textarea id="diagnosisData" aria-label="当前设备加载诊断" readonly></textarea>
+        <button class="quiet" id="refreshDiagnosis">更新并选中诊断</button>
+      </details>
       <div class="scene-title"><h1><span>001</span> · 大雄的家</h1></div>
       <aside class="panel-stack">
         <div class="tools" role="group" aria-label="视口工具">
@@ -56,7 +62,7 @@
         <section id="settingsPanel" class="panel" aria-label="设置" hidden>
           <h2>设置</h2>
           <label>时段<select id="time"><option value="clear">晴昼</option><option value="afternoon">午后</option><option value="blue_hour">蓝调时刻</option></select></label>
-          <label>画质<select id="quality"><option value="balanced">均衡</option><option value="high">高画质</option></select></label>
+          <label>画质<select id="quality"><option id="lightQuality" value="light" hidden>轻量</option><option value="balanced">均衡</option><option value="high">高画质</option></select></label>
           <button id="resetCamera" class="quiet" disabled>复位相机</button>
           <button id="resetScene" class="quiet" disabled>复位场景</button>
         </section>
@@ -66,8 +72,14 @@
           <span class="loading-title">大雄的家</span>
           <p id="loadingText" role="status">正在读取场景…</p>
           <progress id="modelProgress" max="100" aria-label="模型下载进度"></progress>
-          <button class="quiet" id="retryLoad" hidden>重新加载</button>
+          <div class="load-recovery"><button class="quiet" id="retryLoad" hidden>重新加载</button><button class="quiet" id="retryLight" hidden>用轻量模式重试</button></div>
         </div>
+      </div>
+      <div id="exploreLoading" class="scene-loading loading-card" hidden>
+        <p id="exploreLoadingTitle">正在准备漫游世界……</p>
+        <p id="exploreLoadingText" role="status"></p>
+        <progress id="exploreProgress" aria-label="漫游加载进度"></progress>
+        <div><button class="quiet" id="retryExplore" hidden>重试</button><button class="quiet" id="cancelExplore">取消</button></div>
       </div>
       <div id="reticle" class="reticle" aria-hidden="true" hidden></div>
       <div class="walk-hud" id="walkHud" hidden>
@@ -100,5 +112,17 @@
       <p>「复位相机」只调整视角。「复位场景」恢复建筑、动件和环境。</p>
     </form>
   </dialog>
+  <noscript>请开启 JavaScript 后使用三维观景。</noscript>
+  <script>
+    window.setTimeout(function () {
+      if (document.documentElement.dataset.viewerBoot) return;
+      var text = document.getElementById('loadingText');
+      text.textContent = '网页模块未能启动，请检查网络，并尝试重新加载或使用系统浏览器。';
+      document.getElementById('modelProgress').hidden = true;
+      var retry = document.getElementById('retryLoad');
+      retry.hidden = false;
+      retry.onclick = function () { location.reload(); };
+    }, 25000);
+  </script>
 </body>
 </html>
