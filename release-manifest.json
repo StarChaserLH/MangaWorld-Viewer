@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "viewer_version": "1.3.0",
+  "viewer_version": "2.1.0",
   "source": {
-    "commit": "cb4f02f2905deec5390e50ae1f0b53fff716aad7",
-    "base_commit": "cb4f02f2905deec5390e50ae1f0b53fff716aad7",
+    "commit": "1ce5770ef56e1a0940dfabfaa8f73c2eef4d02b3",
+    "base_commit": "1ce5770ef56e1a0940dfabfaa8f73c2eef4d02b3",
     "tree": "committed"
   },
-  "asset_revision": "6g2lite",
+  "asset_revision": "6g2lite-model-qa-01",
   "base": "/MangaWorld-Viewer/",
-  "runtime_prefix": "runtime-adeefabe3d456ec8/",
+  "runtime_prefix": "runtime-1c39aab3480b5142/",
   "transport": "Lossless gzip around Meshopt GLB, Film drawer, runtime metadata, and exploration configuration",
   "wasm": "The exact upstream Rapier WASM is a separate, gzip-compressed, content-hashed asset. Meshopt WASM stays in its JavaScript module.",
   "files": [
@@ -19,13 +19,13 @@
     },
     {
       "path": "NOTICE.md",
-      "bytes": 601,
-      "sha256": "99478aae87c06d3f67e69fcd77547ef4fe96adcadf41c923c3dce40d9b637b7b"
+      "bytes": 608,
+      "sha256": "3c086b0652d0705414cc82df95d285a9b54f4778f2e218d81e6267ff87864cac"
     },
     {
       "path": "README.md",
-      "bytes": 835,
-      "sha256": "9636fa8033fbe9f0f660b862260539bb69c5cd2126ee518adda0dabdc2021b42"
+      "bytes": 896,
+      "sha256": "98feea5ba1f6bc856261f9c35b906cf8b4da59f146b973b9bb46c94efe8b3318"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
@@ -33,9 +33,9 @@
       "sha256": "00164b7c9abd7d6e5eaca07faddcac2d39c270074ad6a0de32524e8edef311b4"
     },
     {
-      "path": "assets/explore-7-JklRky.js",
-      "bytes": 242992,
-      "sha256": "8ba85cdc59f91b96e22215a45116e47cb53f19613b0a00ebfb38ebff2c2b7633"
+      "path": "assets/explore-BLPQQOe8.js",
+      "bytes": 242746,
+      "sha256": "a23b2e639a698d21b0509b18777a17f45e37d726089b7c220485bb06ed242121"
     },
     {
       "path": "assets/fflate.module-DVTTPdyi.js",
@@ -43,19 +43,19 @@
       "sha256": "730e95ab6ef49ca666ad54995b4fcd8fa1837de833de7ee7f545a41422193a8f"
     },
     {
-      "path": "assets/index-3vCa4H46.css",
-      "bytes": 9871,
-      "sha256": "d1575cfd03d8046ef84bb99d1fc4692aecf02dd06e80edc43fb9c9a96b047c82"
+      "path": "assets/index-DgCMk7Sw.js",
+      "bytes": 863956,
+      "sha256": "257a3436e63a3113b9f9dbfa7fda7769a6233e3df96f7f2eeaec36ba9c0e6a1c"
     },
     {
-      "path": "assets/index-C6r1d8Yx.js",
-      "bytes": 857726,
-      "sha256": "b1bcc22e9ce55b9e9cff8747d37381cbdd3483257fdb28e5fe0b530c8b41a25e"
+      "path": "assets/index-ohCl12MW.css",
+      "bytes": 16917,
+      "sha256": "c2afe152f2c81fe3fec74657b0ae5ed68310a566421d31ec32917e3e7226740f"
     },
     {
-      "path": "assets/mark-BvlRzIhN.svg",
-      "bytes": 212,
-      "sha256": "6417302bbab37d15e287f35da13f33de532602b581c9634aed80b56c2c2e9308"
+      "path": "assets/mark-Div9wWf7.svg",
+      "bytes": 797,
+      "sha256": "89e8108372bf6eb7125691c968858b0b664284fe7538fc60fe0177a295d83752"
     },
     {
       "path": "assets/rapier3d.wasm-j83Sj86r.gz",
@@ -63,280 +63,280 @@
       "sha256": "4670a2f4e9de84dd3c74530b6089adecb999fb3972d6c872b1d714b330fcc657"
     },
     {
-      "path": "assets/viewer_timespace-bInWHnvM.js",
+      "path": "assets/viewer_timespace-dw8TFMrG.js",
       "bytes": 2994,
-      "sha256": "f4e0c6782260e486e4f7bcc4d3bbbab57fd0e7a9c2aca27af27d8f8f46e17a3d"
+      "sha256": "f8d3b8fde937f17622d92a97e955d741be9d2d92baa51d8697791bd7bda35842"
     },
     {
       "path": "index.html",
-      "bytes": 9819,
-      "sha256": "180f62a492ac39e14ffc9d269708afea87176cf90b1d31dc208ae1535ecae777"
+      "bytes": 17867,
+      "sha256": "83441340fc53d707d2f2a8759b8c8a125020dac6ff9168b64e1ca1924cb00649"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/actions.json.gz",
-      "bytes": 4693,
-      "sha256": "2d608e22daba2831390290d17fea3be9ca61b0754602afe6c97ca4f7dffd2b70"
+      "path": "runtime-1c39aab3480b5142/actions.json.gz",
+      "bytes": 4701,
+      "sha256": "e016184d5320d1c31a4f65ac446f35940d03539513ce8e27327341f10e135008"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/contact-footprints.json",
+      "path": "runtime-1c39aab3480b5142/contact-footprints.json",
       "bytes": 5472,
       "sha256": "785e1e8de3335472164ff76c718d503d9b51d572d7d79eef186b04b566307c8e"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/drawer.glb.gz",
-      "bytes": 63057,
-      "sha256": "3c08b6cd72e3a1407ab1806c22f1946b2548da966f9c399cc3a0872cfe90a6d6"
+      "path": "runtime-1c39aab3480b5142/drawer.glb.gz",
+      "bytes": 6420,
+      "sha256": "4c92aea24bd5d7464f4be6737125c19900d81d2220b13d2d80ea0b83288ecf88"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/explore-collision.json.gz",
-      "bytes": 12394,
-      "sha256": "4df45e65411e9a90fb913237359e7f05c5edde7947cd9261c9daf2322505e64c"
+      "path": "runtime-1c39aab3480b5142/explore-collision.json.gz",
+      "bytes": 12506,
+      "sha256": "3682438cd3e1176cd48ecff3d930d56a595fc6d052d9c76c9ce09794d6bcd1b3"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/optimized-meshopt.glb.gz",
-      "bytes": 3468981,
-      "sha256": "26d22374db75ef0222721c3616b0a1999835b789093f70289900fe0b644d4638"
+      "path": "runtime-1c39aab3480b5142/optimized-meshopt.glb.gz",
+      "bytes": 3487062,
+      "sha256": "9b13ad7bc5868b1fb8f4c9e691d1378b7547ddaa231571c326ff65d8305d1336"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/runtime-manifest.json.gz",
-      "bytes": 25419,
-      "sha256": "c9c64047f66c01c73f8ff1719886a2a13da8b917046458ab7a9717ecf27ff539"
+      "path": "runtime-1c39aab3480b5142/runtime-manifest.json.gz",
+      "bytes": 25793,
+      "sha256": "c73006314dcacfee5ecdf5be118f6d9619d2114732e1b629d887d4e6458d187c"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/texture-manifest.json",
+      "path": "runtime-1c39aab3480b5142/texture-manifest.json",
       "bytes": 7632,
       "sha256": "96ea516a99a3ec0623dd5acc33665cf5902b1a7389907141ab2df86a2618ce43"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/curtain_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/curtain_base.png",
       "bytes": 48212,
       "sha256": "9647daa50a88a77d41947bff6db0854cb6622c2d97360bfe713af7557e7c6bf1"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/curtain_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/curtain_normal.png",
       "bytes": 91169,
       "sha256": "aa5279e8af3c50136f368e53e34cd1263bd357a513de638d81f830436b059d92"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/curtain_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/curtain_rough.png",
       "bytes": 34730,
       "sha256": "a98a7889edd52ea6ac1616b6a3c20f5ae8cbf415b01123352757016fcc066eb7"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/deskmat_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/deskmat_base.png",
       "bytes": 34764,
       "sha256": "d1130e12ac3796c8a93c3e664cbce71cae06c287a8c1dd6c01c6c59bbc962a52"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/deskmat_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/deskmat_normal.png",
       "bytes": 53285,
       "sha256": "844a892da8ff31724c963b387a2c827ab863733391a78dba1df0bfc2b5e9091e"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/deskmat_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/deskmat_rough.png",
       "bytes": 34770,
       "sha256": "4a419e0f8bcb2727a01878332af6617fa03f388ee5052c9ef44b6f1ace3e7131"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/fabric_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/fabric_base.png",
       "bytes": 43444,
       "sha256": "78ebc8666d437d4ad3d15f76be492f8cf8732f99dd7ad11bacd26074ee620201"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/fabric_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/fabric_normal.png",
       "bytes": 88208,
       "sha256": "031eaf9c273bd8c6a35fe8cae9f036742ac7f43d7ac978446215e7d7878987f5"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/fabric_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/fabric_rough.png",
       "bytes": 34731,
       "sha256": "220b9153607e9d83d8a2b202c22abd4dd6b9f7c52bd18dbba52101e782d7421e"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/furniture_wood_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/furniture_wood_base.png",
       "bytes": 35658,
       "sha256": "748ee07180de162f439a99c1562e84dd05862396c44cbf03d2d30d1dcf1b1c62"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/furniture_wood_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/furniture_wood_normal.png",
       "bytes": 41813,
       "sha256": "66ac88dc31feed9d16d652a7032a21d2ae96adb8be33311db6a96a98159613c6"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/furniture_wood_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/furniture_wood_rough.png",
       "bytes": 24970,
       "sha256": "53239dc7865c4995adf351ff734c82620cc2268d005fdecab558efc06d868f6b"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/ground_aggregate_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/ground_aggregate_base.png",
       "bytes": 43167,
       "sha256": "ce6d3d36190ab8f8f6938dfa07c07b3538d3f1bbc6504e6121e3075f8826d558"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/ground_aggregate_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/ground_aggregate_normal.png",
       "bytes": 62219,
       "sha256": "8a420f6151850db3801bd3dff9a767938f87791f0e06e28d73d2c31a7a2f005c"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/ground_aggregate_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/ground_aggregate_rough.png",
       "bytes": 32241,
       "sha256": "8c62ebcb412ce528ecd3f9e576fb4fd5fc8840e997d255daf27df4ac9819a925"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/masonry_road_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/masonry_road_base.png",
       "bytes": 48396,
       "sha256": "3ed155bbe2830acdb35a5f798f1a7582da8bd831fb228aa3e58dd933558bb0f6"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/masonry_road_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/masonry_road_normal.png",
       "bytes": 82564,
       "sha256": "c901efe1175d14b69c5ff5155a087a190e0a2bc921ef69ccc933633d7b2ba75d"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/masonry_road_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/masonry_road_rough.png",
       "bytes": 32125,
       "sha256": "e518eb5b44300f97d63c4251aed979dd9fd448136d40643e2981c92ae1cf9821"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/mortar_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/mortar_base.png",
       "bytes": 29897,
       "sha256": "89fe87004e44dde03e93a9d469a68bbcb8130d046952bdc0cbaa9d1b8a36410e"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/mortar_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/mortar_normal.png",
       "bytes": 45838,
       "sha256": "df3baae43e76eca308a606ec514ac71255ae37727bdaf9a54e2d6ac490287035"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/mortar_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/mortar_rough.png",
       "bytes": 31022,
       "sha256": "a21e83571c9d825d5069b2154379e0988f66f66a3c604401b016b3d19c3b5682"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/roof_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/roof_base.png",
       "bytes": 33012,
       "sha256": "7994b4fc97eeff100d0f0811ed07769f7ce4e4ef2079c427e6fba2578544e09e"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/roof_joint_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/roof_joint_base.png",
       "bytes": 27598,
       "sha256": "57abd7cff79a3b35cc18cc162db29f40a49c4cdaa4d5b666dced294ef129b59b"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/roof_joint_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/roof_joint_normal.png",
       "bytes": 22604,
       "sha256": "2e6be6acfaf6602a38601f1c28a8f7212c2d4b549993be782b37f1fd0826a8a5"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/roof_joint_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/roof_joint_rough.png",
       "bytes": 26683,
       "sha256": "18e076033ab262e4398584d699cda22cb2b1c7bafd3f00364ca8545b0cf72ab1"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/roof_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/roof_normal.png",
       "bytes": 21055,
       "sha256": "aaaee30594db5a6b6a9159fdeb99f7b3f191dee884cd5568a68ebf09a9c4ff20"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/roof_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/roof_rough.png",
       "bytes": 26466,
       "sha256": "0c6d137fbe8b497e85a886f239f4ae9f7f34396504397464134c95fe15cda029"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/structure_wood_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/structure_wood_base.png",
       "bytes": 30016,
       "sha256": "72512b6942acee490891ebfd3baa8703826efc2f83a8504d01f89e57a27cc6f8"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/structure_wood_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/structure_wood_normal.png",
       "bytes": 41575,
       "sha256": "b7ab4e16e91ab8dc51e594ee24b3f8ec2667c1207705dec6c6910772c0157678"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/structure_wood_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/structure_wood_rough.png",
       "bytes": 25017,
       "sha256": "da2e121ef33d4f09afca6bc6889e62e9687a0b84b09aa3ae137b6afdd59109db"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/tatami_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/tatami_base.png",
       "bytes": 45443,
       "sha256": "b66be008cedeaf0b1e20c34420997c56222a40ca20b7153d4d5096fef2fb54fb"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/tatami_edge_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/tatami_edge_base.png",
       "bytes": 33284,
       "sha256": "0647707f0c8a96a3b954660bd6df8203e5c9491473aac2a162e72dbb8eb8e9b1"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/tatami_edge_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/tatami_edge_normal.png",
       "bytes": 91880,
       "sha256": "67c3a5c944257f89ea45048e03f5bc7166ffd5fa1d80d3e2eee8a9f394a5bfec"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/tatami_edge_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/tatami_edge_rough.png",
       "bytes": 34794,
       "sha256": "caa7aa85fd7a8d59eaca9a5de908232368b07973b4fc6571099a5677d9c0a23a"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/tatami_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/tatami_normal.png",
       "bytes": 116257,
       "sha256": "1b3acb1e6871ae74e59a972e26dc10de1e6419a0942c8e50d5933978b32b0722"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/tatami_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/tatami_rough.png",
       "bytes": 38154,
       "sha256": "4b340789a29fd3087616ac82359d25de1dfb267ce7044c6001631e23415585ba"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/walls_base.png",
+      "path": "runtime-1c39aab3480b5142/textures/walls_base.png",
       "bytes": 31392,
       "sha256": "f87459277407439b4bb4acf3dc74d52acd7bb2f733e32a179ee1e83360326893"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/walls_normal.png",
+      "path": "runtime-1c39aab3480b5142/textures/walls_normal.png",
       "bytes": 54172,
       "sha256": "83aae70cd5620348cc0446c3b244f04819e45775ae0d3fbed902ff18987f2091"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/textures/walls_rough.png",
+      "path": "runtime-1c39aab3480b5142/textures/walls_rough.png",
       "bytes": 32132,
       "sha256": "bd4273591decf5d16a402c8e2b49304af1e04d2d30faf6675f78d3dede35833e"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/timespace.glb.gz",
+      "path": "runtime-1c39aab3480b5142/timespace.glb.gz",
       "bytes": 266756,
       "sha256": "41c3cfa90f586e3c921c141403b1713d977e2ce7463f589af695e71bd9564fe9"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/views/desk.webp",
-      "bytes": 7202,
-      "sha256": "705f0ccbd60b1343bdfc35a775fb5eb01b22a90dddf8b3467dc568420a47c2f4"
+      "path": "runtime-1c39aab3480b5142/views/desk.webp",
+      "bytes": 6820,
+      "sha256": "e5d98e7bd5b6264fa0633dd4ec1e808615ec2815105e009b54ae8627ded0f202"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/views/garden.webp",
-      "bytes": 8540,
-      "sha256": "df0884ec4dbcc48381c2b5ece80217f771110b3533be33d9c3e53ae616ee858b"
+      "path": "runtime-1c39aab3480b5142/views/garden.webp",
+      "bytes": 8584,
+      "sha256": "50a586fbb2992066bf761d71b249118b70e138c8af08f832f397c0dd53106e9d"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/views/house.webp",
-      "bytes": 7984,
-      "sha256": "88a4511a49443aaa4d4b7cc3228c490551457ffbd661e1fca999044d8c01a315"
+      "path": "runtime-1c39aab3480b5142/views/house.webp",
+      "bytes": 2722,
+      "sha256": "4a03560c9e2bc5fd400d611634511c632744d5059eefa0bc0d33b5ca124ff3fb"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/views/living.webp",
-      "bytes": 9346,
-      "sha256": "232c6a3013b3f0cdfda82f081653b7b1d984c470474c7e4557c574461359baa6"
+      "path": "runtime-1c39aab3480b5142/views/living.webp",
+      "bytes": 9104,
+      "sha256": "b22645bdad0518682fb752c408acced2b839c905856066b883596dc2f175f091"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/views/nobita.webp",
-      "bytes": 11036,
-      "sha256": "1bacd021c405801d4337f9ca4dfb4fd1c3b649d375161779b4c5feb9200aa200"
+      "path": "runtime-1c39aab3480b5142/views/nobita.webp",
+      "bytes": 10266,
+      "sha256": "ea65d929cb1c9d98efa4d28736704f89f5e84cfacdcdbaec270321709d5fd686"
     },
     {
-      "path": "runtime-adeefabe3d456ec8/views/street.webp",
-      "bytes": 6800,
-      "sha256": "48d264c3207200710d94475db9718945dd1cfbada4c0d236964ca1b172044b8a"
+      "path": "runtime-1c39aab3480b5142/views/street.webp",
+      "bytes": 6454,
+      "sha256": "1b2b774b7b7c9d839a736a9f6f507fab35b2f6ad8e71780f655f949de2df6d46"
     }
   ],
-  "total_bytes": 8029401
+  "total_bytes": 8006112
 }
